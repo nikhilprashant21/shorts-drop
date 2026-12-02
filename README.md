@@ -99,3 +99,5 @@ Install Node.js, Python 3 (with numpy), ffmpeg and Chrome. In a template copy: `
 - Branding: `@ENGINEERSWITHOUTSLEEP` on every frame (bottom centre), "ENGINEERS WITHOUT SLEEP" built into the scene.
 - Fast first (REAL SPEED cuts on every beat), then slower speed tags while explaining.
 - Every event (bang, pop, step) is computed once in `timeline.js` on the beat grid and used by both the picture and the music.
+
+- `templates/2d_base/`: 2D pixel-art template (8bit_sciences style), first used for video 32.
