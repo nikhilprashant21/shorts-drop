@@ -1,0 +1,48 @@
+{
+ "title": "How to Find a Parking Spot",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [],
+ "lines": [
+  {
+   "text": "I could never find parking at work, so I started leaving home an hour early.",
+   "caps": "NO *PARKING | AN HOUR *EARLY"
+  },
+  {
+   "text": "Everyone else had the same idea, so the car park filled up even earlier.",
+   "caps": "THE SAME *IDEA"
+  },
+  {
+   "text": "So I started sleeping in my car in the car park.",
+   "caps": "SLEPT IN MY *CAR"
+  },
+  {
+   "text": "Security kicked me out, so I bought the car park.",
+   "caps": "BOUGHT THE *CAR PARK"
+  },
+  {
+   "text": "Car parks barely make money, so I added more floors to fit more cars.",
+   "caps": "MORE *FLOORS"
+  },
+  {
+   "text": "More cars meant traffic jams outside, so the city made me build a new road.",
+   "caps": "TRAFFIC *JAMS | A NEW *ROAD"
+  },
+  {
+   "text": "The road had to cross the river, so I built a bridge too.",
+   "caps": "A *BRIDGE"
+  },
+  {
+   "text": "The bridge made the area so popular that my company moved to a bigger office across the river.",
+   "caps": "A BIGGER *OFFICE"
+  },
+  {
+   "text": "The new office has no parking.",
+   "caps": "NO *PARKING"
+  }
+ ]
+}

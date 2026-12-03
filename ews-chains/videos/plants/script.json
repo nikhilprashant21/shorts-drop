@@ -1,0 +1,48 @@
+{
+ "title": "How to Keep My Plants Alive on Holiday",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [],
+ "lines": [
+  {
+   "text": "My plants died every time I went on holiday, so I asked my neighbour to water them.",
+   "caps": "DEAD *PLANTS | MY *NEIGHBOUR"
+  },
+  {
+   "text": "She drowned them, so I installed an automatic watering system.",
+   "caps": "*DROWNED | *AUTOMATIC"
+  },
+  {
+   "text": "It sprang a leak and flooded the flat below.",
+   "caps": "A *LEAK | *FLOODED"
+  },
+  {
+   "text": "The man downstairs sued me, so I hired a lawyer.",
+   "caps": "*SUED | A *LAWYER"
+  },
+  {
+   "text": "I lost, and had to pay for his brand new kitchen.",
+   "caps": "A NEW *KITCHEN"
+  },
+  {
+   "text": "That cost so much that I had to cancel all my holidays.",
+   "caps": "NO *HOLIDAYS"
+  },
+  {
+   "text": "Now I'm home every day to look after my plants.",
+   "caps": "HOME *EVERY DAY"
+  },
+  {
+   "text": "So I water them every single day.",
+   "caps": "*EVERY DAY"
+  },
+  {
+   "text": "I drowned them.",
+   "caps": "*DROWNED"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "How to Stop Losing My Keys",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [],
+ "lines": [
+  {
+   "text": "I kept losing my house keys, so I swapped my lock for a keypad.",
+   "caps": "LOST *KEYS | A *KEYPAD"
+  },
+  {
+   "text": "Then I kept forgetting the code, so I wrote it on the door.",
+   "caps": "ON THE *DOOR"
+  },
+  {
+   "text": "Obviously, I got burgled.",
+   "caps": "*BURGLED"
+  },
+  {
+   "text": "So I hired a security guard to stand at the door.",
+   "caps": "A SECURITY *GUARD"
+  },
+  {
+   "text": "He worked all night, so I built him a little cabin in the garden.",
+   "caps": "A *CABIN"
+  },
+  {
+   "text": "The cabin needed a lock, so I gave him a key.",
+   "caps": "A *KEY"
+  },
+  {
+   "text": "He lost it.",
+   "caps": "HE *LOST IT"
+  }
+ ]
+}

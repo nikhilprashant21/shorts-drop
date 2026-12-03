@@ -1,0 +1,56 @@
+{
+ "title": "How to Get Rid of One Mosquito",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [],
+ "lines": [
+  {
+   "text": "One mosquito kept me up all night, so I bought a bug zapper.",
+   "caps": "ONE *MOSQUITO | A BUG *ZAPPER"
+  },
+  {
+   "text": "Its glowing light pulled in every bug in the neighbourhood.",
+   "caps": "EVERY *BUG"
+  },
+  {
+   "text": "So I taped up every window and door.",
+   "caps": "*SEALED"
+  },
+  {
+   "text": "With no fresh air the house got stuffy, so I installed air conditioning.",
+   "caps": "AIR *CONDITIONING"
+  },
+  {
+   "text": "The air conditioner dripped water outside and made a puddle.",
+   "caps": "A *PUDDLE"
+  },
+  {
+   "text": "And still water is exactly where mosquitoes lay their eggs.",
+   "caps": "MOSQUITO *EGGS"
+  },
+  {
+   "text": "Soon there were thousands, so I put up bat boxes, because bats eat insects.",
+   "caps": "*BATS"
+  },
+  {
+   "text": "The bats moved into my attic instead.",
+   "caps": "IN MY *ATTIC"
+  },
+  {
+   "text": "In many places bat roosts are protected by law, so now I can't touch my own attic.",
+   "caps": "*PROTECTED"
+  },
+  {
+   "text": "People started coming every evening to watch the bats fly out.",
+   "caps": "*TOURISTS"
+  },
+  {
+   "text": "One of them let a mosquito in.",
+   "caps": "ONE *MOSQUITO"
+  }
+ ]
+}

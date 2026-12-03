@@ -1,0 +1,48 @@
+{
+ "title": "How to Walk 10,000 Steps a Day",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [],
+ "lines": [
+  {
+   "text": "I wanted to walk ten thousand steps a day, so I bought a treadmill.",
+   "caps": "10,000 *STEPS | A *TREADMILL"
+  },
+  {
+   "text": "I never used it, so I put it in front of the TV.",
+   "caps": "IN FRONT OF THE *TV"
+  },
+  {
+   "text": "I still just sat there, so I wired the treadmill to power the TV.",
+   "caps": "TREADMILL *POWER"
+  },
+  {
+   "text": "It worked so well that I wired the fridge to it too.",
+   "caps": "THE *FRIDGE"
+  },
+  {
+   "text": "Now I had to keep walking all night to stop the food going off.",
+   "caps": "ALL *NIGHT"
+  },
+  {
+   "text": "So I hired someone to walk the night shift.",
+   "caps": "THE NIGHT *SHIFT"
+  },
+  {
+   "text": "He wanted to be paid, so I took a second job.",
+   "caps": "A SECOND *JOB"
+  },
+  {
+   "text": "The job was across town, so I bought a car.",
+   "caps": "A *CAR"
+  },
+  {
+   "text": "Now I drive everywhere, and I walk about three hundred steps a day.",
+   "caps": "300 *STEPS"
+  }
+ ]
+}

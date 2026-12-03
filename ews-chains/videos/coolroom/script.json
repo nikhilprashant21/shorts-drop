@@ -1,0 +1,48 @@
+{
+ "title": "How to Cool Down My Room",
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lead": 0.3,
+ "outro": 0.8,
+ "gap": 0.18,
+ "music": "bed",
+ "sources": [],
+ "lines": [
+  {
+   "text": "My room was too hot, so I bought a fan.",
+   "caps": "TOO *HOT | A *FAN"
+  },
+  {
+   "text": "The fan just blew the hot air around, so I bought an air conditioner.",
+   "caps": "HOT *AIR | AIR *CONDITIONER"
+  },
+  {
+   "text": "An air conditioner doesn't destroy heat, it pumps it outside, right into my neighbour's window.",
+   "caps": "IT *MOVES HEAT"
+  },
+  {
+   "text": "So he bought one too, pointing straight back at me.",
+   "caps": "POINTING AT *ME"
+  },
+  {
+   "text": "Soon the whole street had one, and the street itself got hotter.",
+   "caps": "THE WHOLE *STREET"
+  },
+  {
+   "text": "So everyone turned them up, and the power grid failed.",
+   "caps": "POWER *CUT"
+  },
+  {
+   "text": "With no power, I moved down to the basement, where it's cool.",
+   "caps": "THE *BASEMENT"
+  },
+  {
+   "text": "It was so cold down there that I bought a heater.",
+   "caps": "A *HEATER"
+  },
+  {
+   "text": "Now my room is too hot.",
+   "caps": "TOO *HOT"
+  }
+ ]
+}
