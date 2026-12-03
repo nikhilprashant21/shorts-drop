@@ -1,0 +1,5 @@
+{"banner":"GUESS WHICH BALL WINS","sub":"straight, curve or dip?","lab":"RACE LAB",
+"formulas":{"rule":"t=\\int \\frac{ds}{\\sqrt{2gy}}\\qquad \\text{fastest path: a cycloid}","tauto":"\\text{on a cycloid: } T=\\pi\\sqrt{r/g}\\ \\text{from any height}"},
+"cards":[[0,"rule","speed comes from height: drop early, win"],[25.5,"tauto","every ball reaches the bottom at the same time"]],
+"captions":[[0,"GUESS WHICH BALL WINS"],[3,"GO!"],[4.2,"TOO FAST? SLOW-MO"],[9,"THE STRAIGHT LINE IS SHORTEST..."],["E.WIN2","BUT THE CURVE WINS!"],[18,"DROP EARLY, GO FASTER"],[25.5,"NOW: 4 BALLS, 4 HEIGHTS"],[28,"WHICH ONE ARRIVES FIRST?"],["E.END","ALL AT ONCE!"],[40,"AND AGAIN..."],[47.2,"EVERY SINGLE TIME"]],
+"shots":[2,10,13.4,20,29,33.1,48]}

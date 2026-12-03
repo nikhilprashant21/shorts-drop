@@ -1,0 +1,5 @@
+{"banner":"WAIT FOR THE WAVE","sub":"15 pendulums, 15 lengths","lab":"WAVE LAB",
+"formulas":{"rule":"f_k=\\frac{16+k}{48\\,\\text{s}}\\qquad k=0,1,\\dots,14","end":"\\text{after } 48\\,\\text{s}: \\ 16,17,\\dots,30\\ \\text{whole swings}\\ \\Rightarrow\\ \\text{in sync}"},
+"cards":[[0,"rule","each pendulum swings one extra time per 48 s"],["E.END","end","every crossing is a note · listen to them line up"]],
+"captions":[[0,"WAIT FOR THE WAVE"],[3,"ALL TOGETHER..."],[7,"A SNAKE!"],[15,"WAVES EVERYWHERE"],[18.5,"3 GROUPS"],[27,"2 GROUPS: ZIG-ZAG"],[30,"PURE CHAOS?"],[40,"THE SNAKE IS BACK..."],[47,"WAIT FOR IT..."],["E.END","ALL BACK IN SYNC!"],[55,"SAME RULE, NEW PATTERNS"]],
+"shots":[3,8,19,27,35,47,51]}

@@ -1,0 +1,9 @@
+<!doctype html><html><head><style>body{margin:0;background:#000}</style></head><body>
+<script type="module">
+const F=[['ARCH','node_modules/@fontsource/archivo-black/files/archivo-black-latin-400-normal.woff2','400'],
+['JBM','node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-700-normal.woff2','700'],
+['JBR','node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-400-normal.woff2','400'],
+['SEG','node_modules/dseg/fonts/DSEG7-Classic/DSEG7Classic-Bold.woff2','400']];
+for(const[n,u,w] of F){const f=new FontFace(n,`url(${u})`,{weight:w});await f.load();document.fonts.add(f);}
+await import('./scene.js'); await window.ready; window.READY=true;
+</script></body></html>

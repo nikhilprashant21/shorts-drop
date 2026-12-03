@@ -1,0 +1,5 @@
+{"banner":"HOW MUCH RICE","sub":"1 grain, then double every square","lab":"RICE LAB",
+"formulas":{"rule":"\\text{square } n:\\ 2^{\\,n-1}\\ \\text{grains}","end":"1+2+4+\\dots+2^{63}=2^{64}-1\\approx 1.8\\times10^{19}\\ \\text{grains}"},
+"cards":[[0,"rule","each square doubles the one before"],["E.END","end","about 460 billion tonnes of rice"]],
+"captions":[[0,"HOW MUCH RICE?"],[3,"1 GRAIN..."],[6,"2... 4... 8..."],[12,"GUESS THE LAST SQUARE"],["E.S21","SQUARE 21: A FULL SACK"],["E.S31","SQUARE 31: A TRUCKLOAD"],["E.S41","SQUARE 41: A CARGO SHIP"],[36,"KEEP DOUBLING..."],["E.END","SQUARE 64: 9.2 QUINTILLION"],[50,"500+ YEARS OF WORLD RICE"]],
+"shots":[3,8,20,30,38,43,52]}

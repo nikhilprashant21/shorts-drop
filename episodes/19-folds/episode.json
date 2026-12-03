@@ -1,0 +1,5 @@
+{"banner":"HOW MANY FOLDS","sub":"to reach the Moon?","lab":"FOLD LAB",
+"formulas":{"rule":"h = 0.1\\,\\text{mm}\\times 2^{\\,n}","moon":"0.1\\,\\text{mm}\\times 2^{42}\\approx 440{,}000\\ \\text{km}\\ >\\ 384{,}400\\ \\text{km}"},
+"cards":[[0,"rule","every fold doubles the thickness"],["E.MOON","moon","fold 42 passes the Moon · fold 51 passes the Sun"]],
+"captions":[[0,"HOW MANY FOLDS?"],[3,"FOLD THE PAPER..."],[10,"GUESS: WHEN DOES IT HIT THE MOON?"],[19,"TALLER THAN YOU"],[25,"TALLER THAN BURJ KHALIFA"],[30,"ABOVE EVERY PLANE"],[33,"OUT INTO SPACE"],[37,"STILL FOLDING..."],["E.MOON","FOLD 42: THE MOON!"],[50,"FOLD 51: THE SUN"]],
+"shots":[2,8,20,28,35,44,52]}

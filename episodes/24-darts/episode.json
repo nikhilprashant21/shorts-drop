@@ -1,0 +1,5 @@
+{"banner":"THROW DARTS TO FIND PI","sub":"random darts, real digits","lab":"DART LAB",
+"formulas":{"rule":"\\pi\\approx 4\\times\\frac{\\text{darts inside}}{\\text{all darts}}","end":"\\frac{\\text{quarter circle}}{\\text{square}}=\\frac{\\pi r^2/4}{r^2}=\\frac{\\pi}{4}"},
+"cards":[[0,"rule","inside the curve = gold, outside = dark"],["E.END","end","every dart is a note: high inside, low outside"]],
+"captions":[[0,"THROW DARTS TO FIND PI"],[3,"THROW AT RANDOM..."],[7,"COUNT THE GOLD ONES"],[11,"FASTER"],["E.S1","3.1... IT'S CLOSING IN"],[28,"THOUSANDS OF DARTS"],["E.S2","3.14 LOCKED IN!"],[40,"ALMOST 10,000"],["E.END","10,000 DARTS: PI = 3.1416"],[52,"PURE RANDOMNESS, REAL PI"]],
+"shots":[4,10,20,30,38,45,55]}

@@ -1,0 +1,5 @@
+{"banner":"WAIT FOR THE GIANT","sub":"each domino is 1.5x bigger","lab":"DOMINO LAB",
+"formulas":{"rule":"h_n = 1\\,\\text{cm}\\times 1.5^{\\,n-1}","end":"h_{20}\\approx 22\\,\\text{m}\\qquad h_{35}\\approx 9.5\\,\\text{km}\\ >\\ \\text{Everest}"},
+"cards":[[0,"rule","a domino can topple one 1.5x its own size"],["E.END","end","every topple is a note · bigger ones ring lower"]],
+"captions":[[0,"WAIT FOR THE GIANT"],[3,"TINY: 1 CM"],[8,"EACH ONE 1.5x BIGGER"],["E.D10","DOMINO 10: 38 CM"],["E.D15","DOMINO 15: 2.9 M"],["E.D19","HERE COMES THE GIANT..."],["E.END","DOMINO 20: 22 M TALL!"],[52,"DOMINO 35 WOULD BEAT EVEREST"]],
+"shots":[3,12,22,32,40,46,54]}
