@@ -1,0 +1,5 @@
+{"banner":"SWITCH OR STAY?","sub":"3 doors, 1 car, 1,000 games","lab":"DOOR LAB",
+"formulas":{"rule":"P(\\text{stay wins})=\\tfrac13\\qquad P(\\text{switch wins})=\\tfrac23","end":"\\text{your first pick is right only }\\tfrac13\\text{ of the time, so switching wins }\\tfrac23"},
+"cards":[[0,"rule","pick a door, the host opens a goat, then stay or switch"],["E.END","end","every win is a note: high for switch, low for stay"]],
+"captions":[[0,"SWITCH OR STAY?"],[3,"PICK A DOOR..."],[4,"HOST OPENS A GOAT"],[5,"STAY OR SWITCH?"],[9,"IT FEELS LIKE 50/50..."],[16,"NOW 1,000 GAMES"],[28,"SWITCH IS PULLING AHEAD"],["E.END","SWITCH WINS 2 IN 3!"],[52,"ALWAYS SWITCH"]],
+"shots":[3.5,5,14.5,25,38,46,55]}
