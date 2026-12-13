@@ -1,0 +1,5 @@
+{"banner":"WAIT FOR THE SUNFLOWER","sub":"only one angle makes it perfect","lab":"PETAL LAB",
+"formulas":{"rule":"\\text{seed } n:\\ \\ r=c\\sqrt{n},\\quad \\theta=n\\times\\alpha","gold":"\\alpha=360^\\circ\\left(1-\\tfrac{1}{\\varphi}\\right)\\approx 137.5^\\circ,\\qquad \\varphi=\\tfrac{1+\\sqrt5}{2}"},
+"cards":[[0,"rule","each new seed turns by the same angle"],["E.G0","gold","the golden angle never lines up, so no gaps"]],
+"captions":[[0,"WAIT FOR THE SUNFLOWER"],[3,"TURN 90° PER SEED"],[7,"4 SPOKES. BORING."],[9,"TRY 120°"],[13,"3 SPOKES"],[15,"TRY 137°"],[20,"SPIRALS... WITH GAPS"],["E.G0","NOW 137.5°: THE GOLDEN ANGLE"],[32,"NO GAPS. ANYWHERE."],["E.END","EXACTLY LIKE A SUNFLOWER"],[52,"1,000 SEEDS, ONE ANGLE"]],
+"shots":[6,12,21,28,38,45,55]}
