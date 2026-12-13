@@ -1,0 +1,5 @@
+{"banner":"INFINITE EDGE, FINITE SPACE?","sub":"grow a snowflake, one rule at a time","lab":"FRACTAL LAB",
+"formulas":{"rule":"\\text{every edge}\\ \\to\\ 4\\ \\text{edges, each } \\tfrac13 \\text{ as long}","end":"P_n=3\\left(\\tfrac43\\right)^n\\to\\infty\\qquad A_n\\to\\tfrac85 A_0"},
+"cards":[[0,"rule","replace the middle third of every edge with a bump"],["E.END","end","the edge goes on forever, the area never passes 1.6x"]],
+"captions":[[0,"INFINITE EDGE, FINITE SPACE?"],[3,"START WITH A TRIANGLE"],[9,"ADD A BUMP TO EVERY EDGE"],[15,"AGAIN"],[21,"AND AGAIN"],[27,"THE EDGE KEEPS GROWING..."],[33,"BUT THE AREA BARELY MOVES"],["E.END","∞ EDGE, 1.6× AREA"],[52,"THE KOCH SNOWFLAKE"]],
+"shots":[5,11,17,23,35,46,55]}

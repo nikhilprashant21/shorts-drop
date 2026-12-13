@@ -1,0 +1,5 @@
+{"banner":"WAIT FOR THE GOLDEN SPIRAL","sub":"1, 1, 2, 3, 5, 8... as squares","lab":"FIBONACCI LAB",
+"formulas":{"rule":"F_{n+1}=F_n+F_{n-1}\\qquad 1,1,2,3,5,8,13,21,\\dots","end":"\\frac{F_{n+1}}{F_n}\\ \\to\\ \\varphi=\\frac{1+\\sqrt5}{2}=1.6180\\ldots"},
+"cards":[[0,"rule","each square's side = the two before it, added"],["E.END","end","the ratio locks onto the golden ratio"]],
+"captions":[[0,"WAIT FOR THE GOLDEN SPIRAL"],[3,"1"],[5.5,"1 AGAIN"],[8,"1 + 1 = 2"],[10.5,"1 + 2 = 3"],[13,"2 + 3 = 5"],[18,"ADD THE LAST TWO, FOREVER"],[28,"WATCH THE RATIO..."],["E.END","1.6180: THE GOLDEN RATIO"],[52,"THE SAME SPIRAL AS SHELLS AND GALAXIES?"]],
+"shots":[6,11,18,28,38,46,55]}

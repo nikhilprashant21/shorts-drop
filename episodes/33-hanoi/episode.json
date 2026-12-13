@@ -1,0 +1,5 @@
+{"banner":"HOW MANY MOVES?","sub":"move the tower, one disk at a time","lab":"TOWER LAB",
+"formulas":{"rule":"\\text{never put a bigger disk on a smaller one}\\qquad \\text{moves}=2^n-1","end":"64\\ \\text{disks}: 2^{64}-1\\ \\text{moves}\\approx 585\\ \\text{billion years at 1 per second}"},
+"cards":[[0,"rule","one more disk doubles the work, plus one"],["E.END","end","every move is a note: small disks ring high"]],
+"captions":[[0,"HOW MANY MOVES?"],[3,"3 DISKS"],["E.S1","7 MOVES"],["E.S2T","5 DISKS"],["E.S2","31 MOVES"],["E.S3T","10 DISKS..."],[36,"STILL GOING..."],["E.END","1,023 MOVES!"],[52,"64 DISKS: 585 BILLION YEARS"]],
+"shots":[6,14,22,30,40,46,55]}

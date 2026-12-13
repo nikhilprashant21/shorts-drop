@@ -1,0 +1,5 @@
+{"banner":"CAN CIRCLES DRAW A HEART?","sub":"add spinning circles, one by one","lab":"FOURIER LAB",
+"formulas":{"rule":"z(t)=\\sum_k c_k\\, e^{\\,i k t}\\qquad \\text{each term = one spinning circle}","end":"\\text{enough circles can draw any closed shape}"},
+"cards":[[0,"rule","each circle spins at a whole-number speed"],["E.END","end","every circle you add is a new note"]],
+"captions":[[0,"CAN CIRCLES DRAW A HEART?"],[3,"1 CIRCLE: JUST A CIRCLE"],[8,"2 CIRCLES: AN EGG"],[13,"3... STILL A BLOB"],[22,"SOMETHING IS FORMING..."],[32,"34 CIRCLES"],["E.END","64 CIRCLES: A HEART!"],[52,"THIS IS A FOURIER SERIES"]],
+"shots":[4,10,20,30,40,48,55]}

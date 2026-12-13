@@ -1,0 +1,5 @@
+{"banner":"WHERE DOES IT END UP?","sub":"each step: random direction","lab":"WALK LAB",
+"formulas":{"rule":"\\text{each step: up, down, left or right, at random}","end":"\\text{typical distance after } n \\text{ steps}\\approx\\sqrt{n}"},
+"cards":[[0,"rule","no plan, no memory, just coin flips"],["E.END","end","2,500 steps, but only about 50 steps from home"]],
+"captions":[[0,"WHERE DOES IT END UP?"],[3,"ONE RANDOM WALKER"],[9,"IT WANDERS... AND WANDERS"],["E.A2","NOW 1,000 WALKERS"],[28,"THEY SPREAD OUT..."],[36,"BUT SLOWER AND SLOWER"],["E.END","DISTANCE ≈ √STEPS"],[52,"4× THE STEPS, ONLY 2× THE DISTANCE"]],
+"shots":[6,14,22,30,38,46,55]}

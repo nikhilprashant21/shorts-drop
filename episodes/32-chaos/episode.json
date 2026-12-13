@@ -1,0 +1,5 @@
+{"banner":"RANDOM DOTS, PERFECT SHAPE?","sub":"jump halfway to a random corner","lab":"CHAOS LAB",
+"formulas":{"rule":"p_{n+1}=\\tfrac12\\,(p_n+\\text{random corner})","end":"\\text{the Sierpinski triangle: dimension } \\log_2 3\\approx1.585"},
+"cards":[[0,"rule","roll a die, jump halfway to that corner, drop a dot"],["E.END","end","pure randomness, the same fractal every time"]],
+"captions":[[0,"RANDOM DOTS, PERFECT SHAPE?"],[3,"PICK A RANDOM CORNER"],[6,"JUMP HALFWAY. DROP A DOT."],[10,"AGAIN... AND AGAIN"],[16,"LOOKS LIKE NOISE"],[26,"WAIT FOR IT..."],["E.END","THE SIERPINSKI TRIANGLE!"],[52,"30,000 RANDOM JUMPS"]],
+"shots":[5,12,20,28,38,46,55]}

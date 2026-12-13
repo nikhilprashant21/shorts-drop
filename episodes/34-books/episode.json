@@ -1,0 +1,5 @@
+{"banner":"HOW FAR CAN BOOKS LEAN?","sub":"stack them over the table edge","lab":"STACK LAB",
+"formulas":{"rule":"\\text{book } k \\text{ from the top sticks out } \\tfrac{1}{2k}","end":"\\text{overhang}=\\tfrac12\\left(1+\\tfrac12+\\tfrac13+\\dots+\\tfrac1n\\right)\\to\\infty"},
+"cards":[[0,"rule","each book's centre of mass just reaches the edge below it"],["E.END","end","the harmonic series grows forever, just very slowly"]],
+"captions":[[0,"HOW FAR CAN BOOKS LEAN?"],[3,"1 BOOK: HALF OVER"],[7,"SLIDE ANOTHER UNDERNEATH"],["E.B4","4 BOOKS: TOP ONE FULLY IN THE AIR!"],[20,"KEEP STACKING..."],[30,"2 BOOK-LENGTHS OUT"],["E.END","NO LIMIT. EVER."],[52,"227 BOOKS: 3 LENGTHS"]],
+"shots":[5,12,17,26,36,46,55]}

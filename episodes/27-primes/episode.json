@@ -1,0 +1,5 @@
+{"banner":"WAIT FOR THE PRIMES","sub":"write 1, 2, 3... in a spiral","lab":"PRIME LAB",
+"formulas":{"rule":"\\text{prime: only divisible by } 1 \\text{ and itself}\\quad 2,3,5,7,11,13,\\dots","end":"\\text{primes crowd onto diagonals like } 4n^2+bn+c"},
+"cards":[[0,"rule","gold = prime, dark = not"],["E.END","end","Stanisław Ulam spotted this while doodling in 1963"]],
+"captions":[[0,"WAIT FOR THE PRIMES"],[3,"1, 2, 3... IN A SPIRAL"],[8,"LIGHT UP THE PRIMES"],[15,"KEEP GOING..."],[26,"SEE THE LINES?"],["E.END","PRIMES LINE UP ON DIAGONALS"],[52,"NOBODY HAS FULLY EXPLAINED WHY"]],
+"shots":[6,14,24,34,42,52]}

@@ -1,0 +1,5 @@
+{"banner":"WAIT FOR THE HIGHWAY","sub":"an ant with just 2 rules","lab":"ANT LAB",
+"formulas":{"rule":"\\text{on dark: turn right} \\qquad \\text{on gold: turn left}\\qquad \\text{flip the square, step}","end":"\\text{after about } 10{,}000 \\text{ steps of chaos, it builds a highway forever}"},
+"cards":[[0,"rule","two rules, nothing else"],["E.END","end","every step flips a note on or off"]],
+"captions":[[0,"WAIT FOR THE HIGHWAY"],[3,"2 RULES: RIGHT ON DARK, LEFT ON GOLD"],[10,"A LITTLE PATTERN..."],[17,"THEN CHAOS"],[28,"THOUSANDS OF STEPS OF MESS"],["E.HW","WAIT... A HIGHWAY!"],[50,"IT NEVER STOPS BUILDING IT"]],
+"shots":[6,14,24,34,42,48,56]}
