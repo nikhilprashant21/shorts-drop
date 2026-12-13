@@ -27,14 +27,19 @@ function captions(t) {
   ctx.fillStyle = 'rgba(40,22,4,0.9)'; rr(W / 2 - w / 2, y - 26, w, 38, 8); ctx.fill();
   glowTxt(typeOn(c[1], t, c[0], 40), W / 2, y + 2, fs + 'px ARCH', GOLD, 10);
 }
+function segText(v, xr, y) { // 7-segment text with a drawn decimal point (the font's '.' is invisible)
+  const [ip, fp] = String(v).split('.'); ctx.font = '30px SEG'; ctx.textAlign = 'right';
+  const draw = (str, x, ghost) => { ctx.fillStyle = '#2a1e08'; ctx.fillText(str.replace(/[0-9]/g, '8'), x, y); ctx.save(); ctx.shadowColor = '#ffae2a'; ctx.shadowBlur = 10; ctx.fillStyle = '#ffb436'; ctx.fillText(str, x, y); ctx.restore(); };
+  if (fp === undefined) { draw(ip, xr); return; }
+  const fw = ctx.measureText(fp).width; draw(fp, xr); const dx = xr - fw - 7; ctx.save(); ctx.shadowColor = '#ffae2a'; ctx.shadowBlur = 8; ctx.fillStyle = '#ffb436'; ctx.beginPath(); ctx.arc(dx + 3.5, y - 2.5, 3, 0, TAU); ctx.fill(); ctx.restore(); draw(ip, dx - 1);
+}
 function lcds(t) {
   const y = 754, gap = 10, w = (W - 72 - gap * 2) / 3; const vals = lcdVals(t);
   for (let q = 0; q < 3; q++) {
     const x = 36 + q * (w + gap);
     ctx.fillStyle = '#1c1004'; rr(x, y, w, 72, 8); ctx.fill(); ctx.strokeStyle = '#a77a2c'; ctx.lineWidth = 2; rr(x, y, w, 72, 8); ctx.stroke();
     txt(vals[q][0], x + 10, y + 17, '700 11px JBM', '#c89a3a', 'left');
-    ctx.font = '30px SEG'; ctx.textAlign = 'right'; ctx.fillStyle = '#2a1e08'; ctx.fillText(vals[q][1].replace(/[0-9]/g, '8'), x + w - 12, y + 60);
-    ctx.save(); ctx.shadowColor = '#ffae2a'; ctx.shadowBlur = 10; ctx.fillStyle = '#ffb436'; ctx.fillText(vals[q][1], x + w - 12, y + 60); ctx.restore();
+    segText(vals[q][1], x + w - 12, y + 60);
   }
 }
 function formulaCard(t) {
